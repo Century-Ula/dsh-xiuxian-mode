@@ -3,6 +3,10 @@
 All notable changes to `dsh-xiuxian-mode` are documented here, with Chinese and English notes for every release.
 本项目的重要变更均记录于此；每个版本都同时提供中文与英文说明。
 
+## [0.2.1] - 2026-12-16
+
+- 发布维护：升级版本并重建发布包、校验文件及文档副本；提示词与功能不变。 / Release maintenance: version bump and rebuilt verified package; no functional changes.
+
 ## [0.2.0] - 2026-12-16
 
 ### 中文
