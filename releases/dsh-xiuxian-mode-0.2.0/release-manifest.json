@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "project": "dsh-xiuxian-mode",
+  "version": "0.2.0",
+  "license": "MIT",
+  "releaseDate": "2026-12-16",
+  "generatedAt": "2026-12-16T00:00:00.000Z",
+  "tool": "packaging/pack-xiuxian-release.mjs",
+  "archive": {
+    "name": "dsh-xiuxian-mode-0.2.0.tar.gz",
+    "format": "tar.gz (ustar, gzip level 9)",
+    "bytes": 24695,
+    "sha256": "54dc342f1ae2b5b7c8ec623ef76f5f3cb5454f0cf89f568d044f943fe61e7b73",
+    "uncompressedTarBytes": 92160,
+    "fileCount": 14,
+    "sourceBytes": 72832,
+    "ratioOfSource": 0.3391
+  },
+  "determinism": {
+    "mtimeEpoch": 1797379200,
+    "mtimeIso": "2026-12-16T00:00:00.000Z",
+    "uid": 0,
+    "gid": 0,
+    "mode": "0644",
+    "sortedPaths": true
+  },
+  "release": {
+    "directory": "dsh-xiuxian-mode-0.2.0",
+    "fileCount": 7,
+    "files": [
+      "CHANGELOG.md",
+      "LICENSE",
+      "README.en.md",
+      "README.md",
+      "dsh-xiuxian-mode-0.2.0.tar.gz",
+      "dsh-xiuxian-mode-0.2.0.tar.gz.sha256",
+      "release-manifest.json"
+    ]
+  },
+  "entries": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 2757,
+      "sha256": "3a01042f881eeb415f477c30f34495f62933d498dda526c984b61e673aacb3e6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "21e2fece3b98d94f0f4daba37290dfe73cee80a51e7be889efa6c189094fd5f4"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 9189,
+      "sha256": "7a45cb51c75b6f59800ddd007773f25fd86a918259a9f8a247e8b11fe240f070"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7996,
+      "sha256": "23fd1c8f59a9bdbb9e41dee318ef2d52f58e5b53b10ac368a313db421b33aca6"
+    },
+    {
+      "path": "cordis.patch.yml",
+      "bytes": 68,
+      "sha256": "e0a52859f62c6b6d35dace4339144c4ed268e713bda099733d7904e5b06deec1"
+    },
+    {
+      "path": "lib/index.js",
+      "bytes": 3186,
+      "sha256": "77f1268dabae4f1167d20ff7f220c56c0063289ca31ac0189309d3b9f202644d"
+    },
+    {
+      "path": "package.json",
+      "bytes": 721,
+      "sha256": "c043128112542f9cdca699606f6f0740e90f942df8598fc160a00a8842ca18b9"
+    },
+    {
+      "path": "prompt/00-draft-source.md",
+      "bytes": 8683,
+      "sha256": "ad7fa88e85f053bba0c539a624b614492c18a6599029c1ba7166d4337a4b2691"
+    },
+    {
+      "path": "prompt/01-system-prompt.md",
+      "bytes": 4355,
+      "sha256": "49e06c2e15672fbdb5d84b9a37e303c294be64f4c7f5383627d405ab3178f757"
+    },
+    {
+      "path": "prompt/02-domain-library.md",
+      "bytes": 2598,
+      "sha256": "9b5f2132823bdaf108841f7d6e448b5322a654b088280161c0205680ad389d80"
+    },
+    {
+      "path": "prompt/03-tribulation.md",
+      "bytes": 4106,
+      "sha256": "e362dc199038f4ad898ecdab29d42507ce0a2071471dd8a105c7db55c627c981"
+    },
+    {
+      "path": "prompt/04-evaluation.md",
+      "bytes": 3893,
+      "sha256": "ac7e247a2c0045bcacb06debd097e0b7a8e78b16a8aaf5ea821f7c9a605ba4ce"
+    },
+    {
+      "path": "prompt/dsh-xiuxian-mode.prompt.md",
+      "bytes": 21448,
+      "sha256": "8f1fba20ad262e9198c6ff649f1a8f97e71a09afca9506a18d2c00d7ead89412"
+    },
+    {
+      "path": "tests/prompt.test.mjs",
+      "bytes": 2764,
+      "sha256": "ad2b56f0f742aa1856ba2935f524945438f5883c57fa5011c72e092bf4b4b20f"
+    }
+  ]
+}

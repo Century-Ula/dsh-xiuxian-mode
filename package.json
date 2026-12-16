@@ -1,7 +1,8 @@
 {
   "name": "dsh-xiuxian-mode",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "dsh-xiuxian-mode: 辨界修士 — 领域辨识、证据分级与不确定性表达的 DSH 提示词插件（独立于任何任务板插件）。",
   "main": "./lib/index.js",
@@ -15,6 +16,8 @@
     "tests",
     "cordis.patch.yml",
     "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "engines": {
